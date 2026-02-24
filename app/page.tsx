@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Github, Twitter, Mail, Code2, Linkedin, Briefcase, Sparkles, Zap, Layers, Globe, Cpu, Palette } from "lucide-react";
 
-const smoothEasing = [0.76, 0, 0.24, 1];
+const smoothEasing: [number, number, number, number] = [0.76, 0, 0.24, 1];
 
 const skills = [
   { name: "React / Next.js", icon: Code2, level: 95 },
